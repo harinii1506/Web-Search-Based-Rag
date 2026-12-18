@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Data & persisted storage
+data/uploads/*
+data/vector_store/*
+data/conversations/*
+!data/uploads/.gitkeep
+!data/vector_store/.gitkeep
+!data/conversations/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
